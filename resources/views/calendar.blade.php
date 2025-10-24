@@ -1,6 +1,6 @@
 <x-layout>
     <x-slot:heading>
-        Calendar Page
+        OKTOBER Page
     </x-slot:heading>
 
     <div class="text-white" id="calendar"></div>
